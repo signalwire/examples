@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "@signalwire/realtime-api": "^3.1.0",
-    "axios": "^0.27.2",
+    "axios": "^0.34.0",
     "dotenv": "^16.0.1",
     "libphonenumber-js": "^1.10.6"
   },

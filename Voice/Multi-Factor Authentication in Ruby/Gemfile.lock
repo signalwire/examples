@@ -20,10 +20,14 @@ GEM
     has-guarded-handlers (1.6.3)
     jwt (2.2.3)
     logger (1.4.3)
+    mini_portile2 (2.5.3)
     multi_json (1.15.0)
     multipart-post (2.1.1)
     mustermann (1.1.1)
       ruby2_keywords (~> 0.0.1)
+    nokogiri (1.11.3)
+      mini_portile2 (~> 2.5.0)
+      racc (~> 1.4)
     nokogiri (1.11.3-x86_64-darwin)
       racc (~> 1.4)
     racc (1.5.2)
@@ -59,10 +63,11 @@ GEM
       nokogiri (>= 1.6, < 2.0)
     websocket-driver (0.7.3)
       websocket-extensions (>= 0.1.0)
-    websocket-extensions (0.1.5)
+    websocket-extensions (0.2.0)
 
 PLATFORMS
   x86_64-darwin-20
+  x86_64-linux
 
 DEPENDENCIES
   dotenv

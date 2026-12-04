@@ -23,7 +23,7 @@ GEM
       mini_portile2 (~> 2.5.0)
       racc (~> 1.4)
     racc (1.5.2)
-    rack (2.2.3)
+    rack (2.2.26)
     rack-protection (2.1.0)
       rack
     ruby2_keywords (0.0.4)

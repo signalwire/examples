@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "@signalwire/compatibility-api": "^3.0.3",
+    "@signalwire/compatibility-api": "^3.2.1",
     "express": "^4.17.2",
     "ngrok": "^4.2.2"
   },
